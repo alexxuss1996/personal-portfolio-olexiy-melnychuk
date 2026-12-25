@@ -29,7 +29,7 @@ const tones = [
         concerns and maintainable codebases.
       </p>
     </div>
-    <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-5">
+    <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
       {skills.map(({ title, icon }, index) => (
         <SkillCard
           icon={icon}
@@ -40,3 +40,45 @@ const tones = [
     </div>
   </div>
 </section>
+
+<script>
+  const section = document.getElementById("skills");
+  const cards = section
+    ? Array.from(section.querySelectorAll<HTMLElement>("[data-skill-card]"))
+    : [];
+  const reduceMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
+
+  if (
+    section &&
+    cards.length &&
+    "IntersectionObserver" in window &&
+    !reduceMotion
+  ) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+
+        cards.forEach((card, index) => {
+          card.animate(
+            [
+              { opacity: 0, transform: "translateY(14px)" },
+              { opacity: 1, transform: "none" },
+            ],
+            {
+              duration: 450,
+              delay: index * 65,
+              easing: "cubic-bezier(0.22, 0.61, 0.36, 1)",
+              fill: "backwards",
+            },
+          );
+        });
+        observer.disconnect();
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" },
+    );
+
+    observer.observe(section);
+  }
+</script>
