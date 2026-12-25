@@ -2,20 +2,13 @@
 import { Icon } from "astro-icon/components";
 
 export interface SkillCardProps {
-  id?: number;
   title: string;
   icon: string;
-  description: string;
   tone?:
     "accent" | "orange" | "blue" | "sky" | "cyan" | "rose" | "violet" | "teal";
 }
 
-const {
-  title,
-  description,
-  icon,
-  tone = "accent",
-} = Astro.props as SkillCardProps;
+const { title, icon, tone = "accent" } = Astro.props as SkillCardProps;
 
 const tones = {
   accent: "text-accent bg-accent/10",
@@ -29,15 +22,16 @@ const tones = {
 };
 ---
 
-<article class="group rounded-card bg-panel p-8 ring-1 ring-line transition duration-300 hover:-translate-y-1 hover:bg-panel-raised hover:shadow-xl">
+<article class="group flex flex-col items-center justify-center gap-3 rounded-card bg-panel p-4 text-center ring-1 ring-line transition duration-300 hover:-translate-y-0.5 hover:bg-panel-raised hover:shadow-lg">
   <div
     class:list={[
-      "mb-6 flex h-14 w-14 items-center justify-center rounded-xl transition-transform group-hover:scale-110",
+      "flex h-12 w-12 shrink-0 items-center justify-center rounded-xl transition-transform group-hover:scale-110",
       tones[tone],
     ]}
   >
-    <Icon name={icon} width={28} height={28} />
+    <Icon name={icon} width={26} height={26} />
   </div>
-  <h3 class="mb-3 font-display text-2xl font-semibold">{title}</h3>
-  <p class="text-sm leading-relaxed text-muted">{description}</p>
+  <h3 class="font-display text-sm font-semibold leading-tight sm:text-base">
+    {title}
+  </h3>
 </article>

@@ -3,38 +3,62 @@
     {
       "id": 1,
       "title": "HTML",
-      "icon": "simple-icons:html5",
-      "description": "Proficient in creating the structure and content of web pages, using tags to format text, insert images, links, and other media elements."
+      "icon": "simple-icons:html5"
     },
     {
       "id": 2,
       "title": "CSS",
-      "icon": "simple-icons:css3",
-      "description": "Skilled in applying styles and layouts to web content, ensuring visually appealing and responsive designs."
+      "icon": "simple-icons:css3"
     },
     {
       "id": 3,
-      "title": "TypeScript",
-      "icon": "simple-icons:typescript",
-      "description": "Experienced in using TypeScript to enhance JavaScript by adding static typing, enabling better code quality."
+      "title": "JavaScript",
+      "icon": "simple-icons:javascript"
     },
     {
       "id": 4,
-      "title": "React",
-      "icon": "simple-icons:react",
-      "description": "Proficient in building interactive and dynamic web applications using React, a popular JavaScript library for creating user interfaces."
+      "title": "TypeScript",
+      "icon": "simple-icons:typescript"
     },
     {
       "id": 5,
-      "title": "Nest.js",
-      "icon": "simple-icons:nestjs",
-      "description": "Experienced in building scalable enterprise-grade server-side architectures, modular dependency injection patterns, RESTful APIs, and microservices."
+      "title": "React",
+      "icon": "simple-icons:react"
     },
     {
       "id": 6,
+      "title": "Tailwind CSS",
+      "icon": "simple-icons:tailwindcss"
+    },
+    {
+      "id": 7,
+      "title": "Astro",
+      "icon": "simple-icons:astro"
+    },
+    {
+      "id": 8,
+      "title": "Node.js",
+      "icon": "simple-icons:nodedotjs"
+    },
+    {
+      "id": 9,
+      "title": "Nest.js",
+      "icon": "simple-icons:nestjs"
+    },
+    {
+      "id": 10,
+      "title": "PostgreSQL",
+      "icon": "simple-icons:postgresql"
+    },
+    {
+      "id": 11,
+      "title": "Git",
+      "icon": "simple-icons:git"
+    },
+    {
+      "id": 12,
       "title": "OpenCode",
-      "icon": "simple-icons:opencode",
-      "description": "Proficient in AI-native development workflows, agentic coding environments, open-source development toolchains, and collaborative code engineering."
+      "icon": "simple-icons:opencode"
     }
   ]
 }
